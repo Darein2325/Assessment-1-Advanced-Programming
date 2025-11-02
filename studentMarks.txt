@@ -1,0 +1,6 @@
+5
+8439,Judy Hopps,10,11,10,43
+9250,JJ Olatunji,18,19,20,85
+7421,Logan Paul,12,14,10,55
+8599,Olivia Rodrigo,19,18,17,92
+8002,Jake Sully,5,8,7,30
